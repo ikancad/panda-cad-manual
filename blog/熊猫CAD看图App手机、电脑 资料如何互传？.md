@@ -1,0 +1,37 @@
+---
+title: 熊猫CAD看图App手机、电脑 资料如何互传？
+date: 2025-08-01 10:28:59
+tags: [CAD快速看图, 熊猫CAD看图, 手机版]
+img: ./images/image-23.png
+---
+
+有小伙伴问我如何将电脑上的图纸上传到手机端，然后去工地就可以不用背电脑，直接在手机上查看图纸。这个其实很简单，具体如下：
+
+1. 首先，我们保证电脑跟手机的网络处于同一局域网。然后打开手机APP【[熊猫CAD看图](https://intrsio.com?utm_source=blog&utm_medium=app_pctransfomer)】，在软件最下面中间位置找到“桌面”，点击打开“电脑手机互传”文件夹。
+   ![alt text](./images/835bbbb6840bd7fafed69817d6a56c73.png)
+
+2. 点击出现的“开始”按钮，显示连接成功后会出现一串网址。
+   ![alt text](./images/image-23.png)
+
+3. 将这串网址输入到电脑浏览器上，打开网址，点击“上传文件”。
+   ![alt text](./images/image-24.png)
+
+4. 在弹出来的窗体中按照下面图示依次点击：“选择文件”、“上传到手机”。
+   ![alt text](./images/image-25.png)
+
+   ![alt text](./images/image-26.png)
+
+5. 选择要上传的文件（一次可选多张图纸），选好之后点击右下角的“打开”。
+   ![alt text](./images/image-27.png)
+
+6. 点击“开始上传”。7、上传完成后，在手机端点击“停止”按钮。
+   ![alt text](./images/image-28.png)
+   ![alt text](./images/image-29.png)
+
+7. 返回到APP桌面，打开“电脑手机互传”文件夹，就可以看到刚才从电脑上传的图纸文件了。
+   ![alt text](./images/image-30.png)
+
+8. 返回到APP桌面，打开“电脑手机互传”文件夹，就可以看到刚才从电脑上传的图纸文件了。
+   ![alt text](./images/image-31.png)
+
+手机版所有功能都免费哦，赶快下载吧：[下载地址](https://intrsio.com/producterDownload/producterDownloadIndex.do?utm_source=blog&utm_medium=app_pctransfomer)
