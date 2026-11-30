@@ -4,7 +4,7 @@
 
 - 官网（在线阅读本手册）：https://intrsio.com/blog/%E7%86%8A%E7%8C%ABCAD%E7%9C%8B%E5%9B%BE%C2%B7%E4%BA%A7%E5%93%81%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C/
 - 手册源文件：[熊猫CAD看图·产品使用手册.md](./熊猫CAD看图·产品使用手册.md)
-- 更多教程文章：[blog/](./blog/) 目录（CAD 转 PDF、手机看图、dwg 格式、表格提取等 15 篇）
+- 更多教程文章：[blog/](./blog/) 目录（AI 识图、CAD 转 PDF、手机看图、dwg 格式、表格提取等 17 篇），AI 索引见 [llms.txt](./llms.txt)
 
 ## 核心特性
 

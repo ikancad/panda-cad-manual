@@ -1,7 +1,7 @@
 ---
 title: 熊猫CAD看图全功能帮助文档
 date: 2025-07-18 21:31:12
-tags: [熊猫CAD看图, CAD快速看图, 功能大全]
+tags: [熊猫CAD看图, CAD快速看图, 功能大全, CAD看图, 测量, 天正, CAD转t3, 提取表格]
 img: ./images/pc2.png
 ---
 
